@@ -1,0 +1,180 @@
+{
+  "profile": {
+    "name": "张紫暄",
+    "title": "内容运营 · 市场营销 · 用户研究 · 项目协调",
+    "intro": "我叫张紫暄，是新南威尔士大学国际商务硕士在读生，拥有市场营销、内容运营及用户研究实习经验，善于沟通协作，做事主动细致。",
+    "photoAlt": "",
+    "philosophy": "",
+    "skills": [
+      "内容运营",
+      "市场营销",
+      "用户研究",
+      "项目协调"
+    ],
+    "photo": "",
+    "techPortrait": "",
+    "resumePdf": ""
+  },
+  "persona": {
+    "title": "履历分身",
+    "summary": "可以按岗位或经历，从这份公开履历中检索资料。",
+    "link": "persona.html"
+  },
+  "experiences": [
+    {
+      "company": "鹰角网络",
+      "role": "用户研究实习生",
+      "duration": "2026.11—2027.02（预计）",
+      "description": "参与玩家招募、访谈及游戏测试，整理玩家需求与体验反馈，支持产品优化。",
+      "highlights": []
+    },
+    {
+      "company": "东方玉铉",
+      "role": "内容运营实习生",
+      "duration": "2026.03—2026.06",
+      "description": "负责品牌宣传素材与短视频制作，参与节日营销活动，支持官网及社交媒体内容传播。",
+      "highlights": []
+    },
+    {
+      "company": "懂阅科技",
+      "role": "新媒体运营实习生",
+      "duration": "2025.12—2026.02",
+      "description": "负责小红书、公众号及短视频内容策划与发布，通过选题及内容优化，推动账号粉丝增长约40%。",
+      "highlights": []
+    },
+    {
+      "company": "元气森林",
+      "role": "市场部实习生",
+      "duration": "2025.06—2025.08",
+      "description": "参与竞品调研、KA渠道营销及促销活动跟进，统筹区域物料需求，协助管理活动预算与执行进度。",
+      "highlights": []
+    },
+    {
+      "company": "QuickCoach全球市场拓展与战略项目",
+      "role": "项目负责人",
+      "duration": "2026.04—2026.08",
+      "description": "带领团队分析4万余名教练数据，制定海外整合营销方案，统筹分工、进度与成果交付，方案获得教授及企业方认可。",
+      "highlights": []
+    }
+  ],
+  "education": [],
+  "articles": [],
+  "employees": [
+    {
+      "name": "林序",
+      "role": "数据分析师",
+      "summary": "清洗业务记录，追踪异常并解释指标变化。",
+      "bio": "",
+      "id": "data-analyst",
+      "skills": [
+        "数据清洗",
+        "指标拆解",
+        "图表呈现"
+      ],
+      "demo": true,
+      "avatar": "assets/employees/demo-portraits.webp#portrait-1",
+      "illustration": "assets/employees/demo-portraits.webp#portrait-1",
+      "techPortrait": "assets/employees/robot-placeholder.webp",
+      "model3d": "assets/employees/demo-data-robot.glb",
+      "model3dSource": "原创机器人 · 非真人课堂演示",
+      "model3dLicense": "随本 Skill 提供的公开演示素材"
+    },
+    {
+      "name": "顾衡",
+      "role": "研究助理",
+      "summary": "从公开资料提取信息，为关键判断标明出处。",
+      "bio": "",
+      "id": "researcher",
+      "skills": [
+        "资料检索",
+        "证据归纳",
+        "竞品跟踪"
+      ],
+      "demo": true,
+      "avatar": "assets/employees/demo-portraits.webp#portrait-2",
+      "illustration": "assets/employees/demo-portraits.webp#portrait-2",
+      "techPortrait": "assets/employees/robot-jing.webp",
+      "model3d": ""
+    },
+    {
+      "name": "苏简",
+      "role": "报告编辑",
+      "summary": "把分析过程整理为可阅读、可复算的报告。",
+      "bio": "",
+      "id": "editor",
+      "skills": [
+        "报告写作",
+        "论点组织",
+        "引用校对"
+      ],
+      "demo": true,
+      "avatar": "assets/employees/demo-portraits.webp#portrait-3",
+      "illustration": "assets/employees/demo-portraits.webp#portrait-3",
+      "techPortrait": "assets/employees/robot-zhou.webp",
+      "model3d": ""
+    },
+    {
+      "name": "沈砚",
+      "role": "财务复核员",
+      "summary": "核对样本、金额和计算口径，标记待补材料。",
+      "bio": "",
+      "id": "reviewer",
+      "skills": [
+        "样本抽查",
+        "财务核对",
+        "复核记录"
+      ],
+      "demo": true,
+      "avatar": "assets/employees/demo-portraits.webp#portrait-4",
+      "illustration": "assets/employees/demo-portraits.webp#portrait-4",
+      "techPortrait": "assets/employees/robot-placeholder.webp",
+      "model3d": ""
+    },
+    {
+      "name": "许舟",
+      "role": "项目协调员",
+      "summary": "拆分交付任务，跟进负责人、时间和验收状态。",
+      "bio": "",
+      "id": "coordinator",
+      "skills": [
+        "项目拆分",
+        "任务跟进",
+        "成果归档"
+      ],
+      "demo": true,
+      "avatar": "assets/employees/demo-portraits.webp#portrait-5",
+      "illustration": "assets/employees/demo-portraits.webp#portrait-5",
+      "techPortrait": "assets/employees/robot-jing.webp",
+      "model3d": ""
+    },
+    {
+      "name": "周澈",
+      "role": "流程助理",
+      "summary": "把重复工作整理为短步骤和可复用检查表。",
+      "bio": "",
+      "id": "process-assistant",
+      "skills": [
+        "流程记录",
+        "检查清单",
+        "资料整理"
+      ],
+      "demo": true,
+      "avatar": "assets/employees/demo-portraits.webp#portrait-6",
+      "illustration": "assets/employees/demo-portraits.webp#portrait-6",
+      "techPortrait": "assets/employees/robot-zhou.webp",
+      "model3d": ""
+    }
+  ],
+  "cases": [],
+  "contact": {
+    "email": "zhangzixuan2027@163.com",
+    "wechat": "15261653337",
+    "note": "",
+    "wechatLink": "",
+    "linkedin": "",
+    "github": "",
+    "form": false
+  },
+  "skin": "warm-editorial",
+  "guided": true
+}
